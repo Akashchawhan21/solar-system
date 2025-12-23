@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+  font-family: Arial, sans-serif;
+}
+
+/* Info Panel */
+.info-panel {
+  position: fixed;
+  right: -300px;
+  top: 0;
+  width: 280px;
+  height: 100%;
+  background: rgba(0,0,0,0.85);
+  color: white;
+  padding: 20px;
+  transition: 0.4s ease;
+}
+
+.info-panel.active {
+  right: 0;
+}
+
+.info-panel h2 {
+  margin-top: 0;
+  color: #00c8ff;
+}
